@@ -1,0 +1,4 @@
+ # Easy. Fast. Convenient
+
+    1C is a free an open-source class schedule system developed by Yerenzter of Qubonic Arts & Software, AYCQ. for BS - INFO 1C students. It offers an optimized, fluid and immersive experience which 1C does not have any web framework or libraries implemented to achieve a better performance and save space to your mobile 
+    We created a nano sized application using an Android Java and Web languages(including HTML5, CSS3, JavScript) I had made my own custom web library named Qubonic Hydra which offers a best performance and on the go development of your creating a web & web application without any further configurations.
